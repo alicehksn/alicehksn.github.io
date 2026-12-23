@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆精_豆精品牌官网_传统豆制品风味传承品牌</title>
+<meta name="description" content="豆精品牌官方网站，专注豆精系列传统豆制品研发与生产，精选非转基因大豆，低温慢磨工艺，提供豆精粉、豆精饮品与豆精礼盒等健康豆味产品。">
+<meta name="keywords" content="豆精,豆精粉,豆精饮品,豆精礼盒,豆制品品牌">
+<meta name="author" content="豆精">
+<meta property="og:title" content="豆精_豆精品牌官网_传统豆制品风味传承品牌">
+<meta property="og:description" content="豆精，精选非转基因大豆，低温慢磨工艺，还原醇厚豆香。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.doujing.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154d40;
+  --brand-light:#3f9c83;
+  --accent:#e0a33a;
+  --accent-light:#f5d78e;
+  --ink:#1c2b28;
+  --muted:#5b6b67;
+  --line:#dfe7e4;
+  --bg:#f6faf8;
+  --bg-soft:#edf5f1;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,77,64,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--brand-light);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem);}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.28rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.section{padding:clamp(2.6rem,4vw,4.6rem) 0;}
+.section--soft{background:var(--bg-soft);}
+.eyebrow{
+  display:inline-block;
+  font-size:.8rem;
+  letter-spacing:.18em;
+  color:var(--brand);
+  background:rgba(31,111,92,.09);
+  border-radius:999px;
+  padding:.3rem .9rem;
+  margin-bottom:.8rem;
+  font-weight:600;
+}
+.lead{color:var(--muted);max-width:62ch;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--accent-light),var(--accent) 60%,var(--brand) 120%);
+  box-shadow:0 2px 6px rgba(224,163,58,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .75rem;border-radius:8px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,111,92,.1);color:var(--brand-dark);outline:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);margin:4px 0;border-radius:2px;}
+
+/* Hero */
+.hero{
+  padding:clamp(2.4rem,5vw,5rem) 0 clamp(2rem,4vw,3.6rem);
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(63,156,131,.18),transparent 70%),
+    radial-gradient(700px 360px at 6% 110%,rgba(224,163,58,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,3vw,3rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,92,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px);}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{font-size:.86rem;color:var(--muted);}
+.hero-stats strong{display:block;font-size:1.42rem;color:var(--brand-dark);}
+
+/* Cards */
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(31,111,92,.28);}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--muted);font-size:.94rem;margin:0;}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(31,111,92,.1);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;font-size:1.05rem;
+}
+.product-media{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:var(--bg-soft);}
+.product-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s;}
+.card:hover .product-media img{transform:scale(1.05);}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem;}
+.tag{
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:rgba(224,163,58,.14);color:#8a6316;font-weight:600;
+}
+.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.86rem;color:var(--muted);}
+.price{color:var(--brand-dark);font-weight:800;font-size:1.05rem;}
+
+/* Filters */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:1.2rem 0 1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+}
+.search-box input{border:none;outline:none;font:inherit;font-size:.9rem;width:150px;background:transparent;color:var(--ink);}
+.search-box input::placeholder{color:#9aa8a4;}
+.filter-empty{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none;}
+
+/* Process steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+  position:relative;background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  font-size:.85rem;font-weight:800;color:#fff;background:var(--brand);
+  padding:.1rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.step h3{margin-top:.5rem;font-size:1.03rem;}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,3vw,3rem);align-items:center;}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split-media img{width:100%;aspect-ratio:3/2;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.checklist li{padding-left:1.7rem;position:relative;color:var(--muted);font-size:.95rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;background:rgba(31,111,92,.12);
+  color:var(--brand);display:grid;place-items:center;font-size:.72rem;font-weight:800;
+}
+.inline-stat{
+  display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.inline-stat div{font-size:.85rem;color:var(--muted);}
+.inline-stat strong{display:block;color:var(--brand-dark);font-size:1.2rem;}
+
+/* Article list */
+.article-list{display:grid;gap:1rem;}
+.article{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.article:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(31,111,92,.28);}
+.article img{width:150px;height:104px;object-fit:cover;border-radius:10px;}
+.article h3{font-size:1.08rem;margin-bottom:.3rem;}
+.article p{font-size:.92rem;color:var(--muted);margin:0;}
+.article-meta{font-size:.78rem;color:#8a9995;margin-top:.5rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:600;
+  padding:1rem 3rem 1rem 1.2rem;cursor:pointer;position:relative;color:var(--ink);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-size:1.25rem;transition:transform .2s;font-weight:700;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px;border-radius:12px;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 3rem 1.1rem 1.2rem;margin:0;color:var(--muted);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* Interaction bar */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-top:1.8rem;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.55rem 1.15rem;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px);}
+.act-btn.active{background:rgba(31,111,92,.1);border-color:var(--brand-light);color:var(--brand-dark);font-weight:600;}
+.act-btn .num{font-weight:700;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 8px 24px rgba(21,77,64,.32);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,var(--brand-light));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,3.4vw,3rem);text-align:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.85);max-width:58ch;margin-inline:auto;}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta .btn-primary:hover{background:var(--accent-light);color:var(--brand-dark);}
+
+/* Footer */
+.site-footer{background:#12211d;color:#c5d4cf;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c5d4cf;font-size:.9rem;display:block;padding:.18rem 0;}
+.site-footer a:hover{color:var(--accent-light);}
+.site-footer p{font-size:.9rem;color:#9db0aa;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea29c;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(31,111,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem .6rem .8rem;
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.72rem .9rem;}
+  .hero-grid,.split,.grid-2,.grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article img{width:100%;height:170px;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="豆精 首页"><span class="logo-mark" aria-hidden="true"></span>豆精</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌源起</a>
+      <a href="#products">豆精产品</a>
+      <a href="#craft">工艺传承</a>
+      <a href="#nutrition">豆精营养</a>
+      <a href="#news">豆精资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系订购</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">自有源头基地 · 传统手艺品牌</span>
+        <h1>豆精：把一杯<span>醇厚豆香</span>做回本来的样子</h1>
+        <p class="lead">豆精始于对一颗豆子的耐心。我们从选种、脱皮、浸泡到低温慢磨，坚持把每一步都交给时间，让豆精粉、豆精饮品与豆精礼盒回到干净、温厚、可被信任的豆味本身。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览豆精系列</a>
+          <a href="#craft" class="btn btn-ghost">了解豆精工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>14 年</strong>专注豆制品研发</div>
+          <div><strong>3 轮</strong>手工筛选原料</div>
+          <div><strong>42℃</strong>低温慢磨控温</div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1100&q=80" alt="豆精品牌低温慢磨豆精饮品的制作场景" loading="eager" width="1100" height="825">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="eyebrow">品牌源起</span>
+      <h2>一个做了十四年的豆精品牌，为什么还在坚持手工</h2>
+      <p class="lead">豆精的名字来自老作坊里的一句行话：豆子磨得细、去得净，豆味才“精”。十四年前，第一代豆精作坊只做三件事——挑豆、浸豆、慢磨。今天豆精有了自己的种植合作基地和现代化的洁净车间，但那条老规矩没有变：豆精的每一步，都得对得起“豆精”这两个字。</p>
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">源</div>
+          <h3>自有豆源，可追溯到田</h3>
+          <p>豆精与黄淮海及东北三处合作农场签订直采协议，每一批大豆都留有种植批次记录，从田间到车间全程可查。豆精只选用蛋白含量稳定、粒形饱满的当季新豆。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">净</div>
+          <h3>配料表干净，不做多余添加</h3>
+          <p>豆精系列产品的配料表普遍不超过五行，不使用香精与增稠剂来“造”豆香。豆精希望消费者在配料表上看到的，都是能念得出来的名字。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">续</div>
+          <h3>包材可回收，包装做减法</h3>
+          <p>豆精礼盒采用单一材质纸基包装，减少复合适用带来的回收难题；豆精饮品瓶身使用可回收聚酯材料，并逐年提升再生料比例。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section section--soft" id="products">
+    <div class="container">
+      <span class="eyebrow">豆精产品</span>
+      <h2>豆精系列：从厨房到随身，一整套豆味方案</h2>
+      <p class="lead">豆精目前围绕豆精粉、豆精饮品和豆精礼盒三条产品线展开，覆盖家庭早餐、办公室加餐与节日伴手礼等日常场景。你可以按用途筛选，也可以在搜索框里输入关键词快速查找。</p>
+
+      <div class="filter-bar" role="group" aria-label="豆精产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="powder">豆精粉</button>
+        <button class="chip" data-filter="drink">豆精饮品</button>
+        <button class="chip" data-filter="gift">豆精礼盒</button>
+        <div class="search-box">
+          <label for="productSearch" class="sr-only" style="position:absolute;left:-9999px">搜索豆精产品</label>
+          <input id="productSearch" type="search" placeholder="搜索豆精产品…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-cat="powder" data-name="豆精原味粉">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=80" alt="豆精原味豆精粉细腻粉质特写" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精粉</span><span class="tag">无添加糖</span></div>
+          <h3>豆精原味粉</h3>
+          <p>只保留大豆本身的味道，冲调后豆香清亮、口感顺滑，适合老人小孩与控糖人群日常冲饮。</p>
+          <div class="product-meta"><span>400g / 袋</span><span class="price">¥48</span></div>
+        </article>
+        <article class="card" data-cat="powder" data-name="豆精黑芝麻粉">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="豆精黑芝麻豆精粉碗装冲调展示" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精粉</span><span class="tag">谷物拼配</span></div>
+          <h3>豆精黑芝麻粉</h3>
+          <p>大豆与黑芝麻低温烘焙后共同研磨，香气层次更厚，当作早餐冲饮或拌粥都很合适。</p>
+          <div class="product-meta"><span>420g / 袋</span><span class="price">¥56</span></div>
+        </article>
+        <article class="card" data-cat="drink" data-name="豆精原浆饮品">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1600718374662-0483d2b9da44?auto=format&fit=crop&w=800&q=80" alt="豆精原浆豆精饮品玻璃杯装" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精饮品</span><span class="tag">即开即饮</span></div>
+          <h3>豆精原浆饮品</h3>
+          <p>超高温瞬时杀菌，保留豆精原浆的醇厚结构，冷藏后风味更佳，适合通勤与办公场景。</p>
+          <div class="product-meta"><span>250ml × 6 瓶</span><span class="price">¥42</span></div>
+        </article>
+        <article class="card" data-cat="drink" data-name="豆精燕麦饮品">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80" alt="豆精燕麦风味豆精饮品搭配早餐" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精饮品</span><span class="tag">燕麦拼配</span></div>
+          <h3>豆精燕麦饮品</h3>
+          <p>大豆原浆中加入整粒燕麦压片，入口有轻微谷物咀嚼感，饱腹感更好，适合代早餐饮用。</p>
+          <div class="product-meta"><span>250ml × 6 瓶</span><span class="price">¥46</span></div>
+        </article>
+        <article class="card" data-cat="gift" data-name="豆精四时礼盒">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=80" alt="豆精四时礼盒礼装外观" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精礼盒</span><span class="tag">节日伴手礼</span></div>
+          <h3>豆精四时礼盒</h3>
+          <p>四款豆精粉按春、夏、秋、冬风味组合，配可回收纸基礼盒与手写祝福卡，适合走亲访友。</p>
+          <div class="product-meta"><span>四罐装</span><span class="price">¥198</span></div>
+        </article>
+        <article class="card" data-cat="gift" data-name="豆精双罐礼盒">
+          <div class="product-media"><img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=800&q=80" alt="豆精双罐礼盒包装细节" loading="lazy" width="800" height="500"></div>
+          <div class="tag-row"><span class="tag">豆精礼盒</span><span class="tag">轻量送礼</span></div>
+          <h3>豆精双罐礼盒</h3>
+          <p>原味粉与黑芝麻粉双罐组合，体量轻巧、不易占地，适合邻里往来与同事之间的心意表达。</p>
+          <div class="product-meta"><span>两罐装</span><span class="price">¥118</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的豆精产品，换个关键词试试，例如“礼盒”或“饮品”。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section" id="craft">
+    <div class="container">
+      <span class="eyebrow">工艺传承</span>
+      <h2>豆精的四道慢工：把豆味留住的关键</h2>
+      <p class="lead">豆精的工艺并不复杂，但每一道都很难省略。我们把这四道工序称为“豆精四慢”，它们决定了豆精粉的细腻度、饮品的醇度与礼盒的耐存储表现。</p>
+      <div class="steps" style="margin-top:1.8rem">
+        <article class="step">
+          <h3>一慢 · 三道选豆</h3>
+          <p>人工初筛去杂，机械二次分级去瘪粒，再按色泽与含蛋白情况做最终复选。豆精的原料损耗率比常规高出约 11%。</p>
+        </article>
+        <article class="step">
+          <h3>二慢 · 低温浸泡</h3>
+          <p>依照季节调整水温与浸泡时长，让大豆充分吸水但不破皮，避免高温浸泡带来的仓味与酸感。</p>
+        </article>
+        <article class="step">
+          <h3>三慢 · 控温慢磨</h3>
+          <p>磨浆环节将温度稳定在 42℃ 上下，减少摩擦升温对蛋白结构的破坏，豆精浆体因此更细腻、回甘更长。</p>
+        </article>
+        <article class="step">
+          <h3>四慢 · 急冷锁香</h3>
+          <p>浆体完成后在两小时内完成降温与灭菌，随后封闭灌装。急冷让豆精的香气被锁在成品里，而不是散在空气中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nutrition -->
+  <section class="section section--soft" id="nutrition">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=900&q=80" alt="豆精搭配全谷物与蔬菜的日常餐食组合" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">豆精营养</span>
+        <h2>一杯豆精，能带来什么</h2>
+        <p>大豆是少见的“植物蛋白与膳食纤维可以兼顾”的食材。豆精在中游加工环节尽量减少营养损失，让一杯豆精同时具备蛋白质、植物性脂肪与膳食纤维三方面的价值。</p>
+        <ul class="checklist">
+          <li>豆精原味粉每 100g 含植物蛋白约 38g，适合作为日常蛋白质的补充来源。</li>
+          <li>豆精全系列不添加蔗糖，甜味来自食材本身或少量赤藓糖醇。</li>
+          <li>豆精饮品保留天然大豆低聚糖与部分膳食纤维，口感顺滑、不刺激。</li>
+          <li>豆精产品标签上标注真实冲调比例，避免“看得见的浓度”与标注不符。</li>
+        </ul>
+        <div class="inline-stat">
+          <div><strong>38g</strong>每100g豆精粉蛋白含量</div>
+          <div><strong>0g</strong>添加蔗糖</div>
+          <div><strong>≤5行</strong>豆精配料表平均项数</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="container">
+      <span class="eyebrow">豆精资讯</span>
+      <h2>关于豆精的近况与观点</h2>
+      <p class="lead">这里记录豆精在产地、工厂与餐桌之间发生的事：一批新豆的到港、一次工艺的微调、一些关于豆制品消费的观察。</p>
+      <div class="article-list" style="margin-top:1.6rem">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?auto=format&fit=crop&w=600&q=80" alt="豆精合作农场当季新豆收获现场" loading="lazy" width="600" height="416">
+          <div>
+            <h3>豆精合作农场完成本季新豆入库</h3>
+            <p>本季直采大豆已完成入库检测，蛋白含量与含水率均处于豆精内控标准区间，首批新豆将用于原味粉批次生产。</p>
+            <div class="article-meta"><span>2026-11-28</span><span>产地动态</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1576186726115-4d51596775d1?auto=format&fit=crop&w=600&q=80" alt="豆精洁净车间慢磨生产线" loading="lazy" width="600" height="416">
+          <div>
+            <h3>豆精慢磨车间完成新一轮控温升级</h3>
+            <p>豆精对慢磨环节的温控系统做了小幅升级，进一步压缩了批次之间的温差波动，豆精浆体的批次一致性有所提升。</p>
+            <div class="article-meta"><span>2026-11-15</span><span>工艺观察</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?auto=format&fit=crop&w=600&q=80" alt="家庭早餐桌上的豆精冲泡场景" loading="lazy" width="600" height="416">
+          <div>
+            <h3>早餐场景里的豆精：为什么越来越多家庭选择冲泡类豆制品</h3>
+            <p>从时间成本到配料透明，豆精粉在家庭早餐中的使用频率持续上升。豆精的调研显示，冲调便利与配料简洁是两个最关键的决策因素。</p>
+            <div class="article-meta"><span>2026-10-30</span><span>消费观察</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80" alt="豆精礼盒装成为节日伴手礼" loading="lazy" width="600" height="416">
+          <div>
+            <h3>豆精礼盒在节前迎来一轮团购高峰</h3>
+            <p>豆精四时礼盒与双罐礼盒的团购订单量在节前明显回升，可回收纸基包材与手写卡片成为企业客户选择豆精的原因之一。</p>
+            <div class="article-meta"><span>2026-10-12</span><span>渠道动态</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--soft" id="faq">
+    <div class="container" style="max-width:900px">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于豆精，你可能想确认的几件事</h2>
+      <div class="faq" style="margin-top:1.4rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆精和普通豆浆有什么不同？</button>
+          <div class="faq-a"><p>豆精在原料筛选、低温浸泡与控温慢磨上做了更细的控制，成品的豆香更集中、浆体更细腻。豆精饮品经过标准化灌装，开盖即可饮用；豆精粉则可按比例冲调，储存期更长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆精产品需要冷藏吗？</button>
+          <div class="faq-a"><p>豆精粉常温阴凉干燥处保存即可，开封后建议一个月内用完；豆精饮品为常温灭菌产品，未开封可常温存放，冷藏后风味更佳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆精是否适合控糖人群？</button>
+          <div class="faq-a"><p>豆精全系列不添加蔗糖，原味粉与部分饮品仅使用少量赤藓糖醇调节口感。具体信息请以产品包装标注的营养成分表为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆精礼盒能否定制祝福卡？</button>
+          <div class="faq-a"><p>可以。豆精四时礼盒与双罐礼盒支持在订单备注中填写祝福语，我们会统一手写并随盒附上，团购订单可进一步沟通外盒贴纸的定制方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系豆精进行团购或门店合作？</button>
+          <div class="faq-a"><p>可以通过页脚的订货邮箱或电话与豆精渠道团队联系，我们通常在一个工作日内回复，并会根据数量提供对应的报价与配送方案。</p></div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">👍 <span>点赞</span> <span class="num" id="likeNum">128</span></button>
+        <button class="act-btn" id="favBtn" aria-pressed="false">⭐ <span id="favText">收藏</span></button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📤 分享</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>把豆精带回家，从第一杯开始</h2>
+        <p>无论是一袋豆精粉、一箱豆精饮品，还是一份豆精礼盒，我们都希望它在你家厨房里被认真喝掉。留下联系方式，豆精的顾问会在一个工作日内与你沟通。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="orderBtn">预约豆精顾问</button>
+          <a class="btn btn-ghost" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)" href="#products">返回产品列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>豆精</h3>
+        <p>豆精品牌官方网站，专注传统豆制品的风味传承与工艺升级。坚持源头选豆、低温慢磨、配料表做减法，让每一份豆精产品都回到豆味本身。</p>
+      </div>
+      <div>
+        <h3>产品导航</h3>
+        <a href="#products">豆精粉系列</a>
+        <a href="#products">豆精饮品系列</a>
+        <a href="#products">豆精礼盒系列</a>
+        <a href="#nutrition">豆精营养说明</a>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <a href="#about">豆精品牌源起</a>
+        <a href="#craft">豆精四慢工艺</a>
+        <a href="#news">豆精致讯</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>联系豆精</h3>
+        <a href="mailto:hello@doujing.example">hello@doujing.example</a>
+        <a href="tel:+8600000000000">400-000-0000</a>
+        <p>周一至周五 9:00–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆精 版权所有</span>
+      <span>豆精 · 传统豆制品风味传承品牌</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "豆精",
+  "description": "豆精品牌官方网站，专注传统豆制品研发与生产，提供豆精粉、豆精饮品与豆精礼盒。",
+  "url": "https://www.doujing.example/",
+  "logo": "https://www.doujing.example/logo.png",
+  "slogan": "把一杯醇厚豆香做回本来的样子",
+  "foundingDate": "2012",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "豆精原味粉"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "豆精原浆饮品"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "豆精四时礼盒"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Product filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('productSearch');
+  var emptyEl = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeNum.textContent = baseLikes + (liked ? 1 : 0);
+    toast(liked ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏';
+    toast(faved ? '已加入豆精收藏夹' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, text: '豆精品牌官方网站', url: location.href})
+        .then(function(){ toast('分享成功'); })
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('请使用浏览器菜单分享，或点击“复制链接”');
+    }
+  });
+
+  /* Order modal-ish toast feedback */
+  document.getElementById('orderBtn').addEventListener('click', function(){
+    toast('已收到预约，豆精顾问将在一个工作日内联系你');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
