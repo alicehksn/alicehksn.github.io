@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网每日大赛hlw_每日大赛往期内容_每日大赛榜单_黑料网</title>
+<meta name="description" content="黑料网每日大赛hlw，每日更新每日大赛往期内容、每日大赛榜单与赛制解析，帮助读者快速了解每日大赛各赛区主题、投稿入口与评审规则。">
+<meta name="keywords" content="黑料网每日大赛hlw,每日大赛,每日大赛榜单,每日大赛往期内容,黑料网">
+<meta name="author" content="黑料网每日大赛hlw">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1f4fb0;
+  --brand-soft:#eaf1ff;
+  --accent:#ff7a45;
+  --ink:#1a2233;
+  --ink-2:#475067;
+  --ink-3:#7a8399;
+  --line:#e3e8f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 6px 24px rgba(31,79,176,.08);
+  --shadow-lg:0 14px 40px rgba(31,79,176,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.3px;color:var(--brand-dark)}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:11px;background:linear-gradient(135deg,var(--brand),#5b8cff);color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;flex:0 0 auto}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:1.2px}
+.nav-toggle{display:none;width:2.5rem;height:2.5rem;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav ul{display:flex;gap:.2rem;align-items:center}
+.nav a{padding:.5rem .78rem;border-radius:10px;font-size:.93rem;font-weight:600;color:var(--ink-2);transition:.2s;display:block}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{display:flex;gap:.5rem;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.62rem 1.1rem;border-radius:12px;font-weight:700;font-size:.9rem;transition:.22s;white-space:nowrap}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,237,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#eaf1ff 0%,#f6f8fc 55%,#fff 100%);padding:3.4rem 0 3rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(47,111,237,.16),transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.tag-line{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.35)}}
+.hero h1{font-size:clamp(1.75rem,4vw,2.6rem);line-height:1.28;letter-spacing:-.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(255,122,69,.28) 62%)}
+.hero p{color:var(--ink-2);font-size:1.02rem;max-width:34rem;margin-bottom:1.5rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;max-width:32rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .95rem}
+.stat b{display:block;font-size:1.32rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.78rem;color:var(--ink-3)}
+.hero-card{background:#fff;border-radius:22px;padding:1.25rem;box-shadow:var(--shadow-lg);border:1px solid var(--line);transform:rotate(.7deg)}
+.hero-card h2{font-size:1rem;margin-bottom:.85rem;display:flex;align-items:center;justify-content:space-between;font-weight:800}
+.hero-card h2 span{font-size:.72rem;color:var(--ink-3);font-weight:500}
+.rank-item{display:flex;gap:.8rem;align-items:center;padding:.6rem;border-radius:12px;transition:.2s}
+.rank-item:hover{background:var(--brand-soft)}
+.rank-no{width:1.7rem;height:1.7rem;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;font-weight:800;display:grid;place-items:center;flex:0 0 auto}
+.rank-item:nth-child(2) .rank-no{background:#fff1e8;color:#d9591e}
+.rank-item:nth-child(3) .rank-no{background:#eef7ee;color:#2f8a48}
+.rank-item p{font-size:.86rem;font-weight:600;line-height:1.5}
+.rank-item small{color:var(--ink-3);font-size:.74rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.eyebrow{font-size:.76rem;letter-spacing:2px;color:var(--brand);font-weight:800;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.4rem 0 .65rem;line-height:1.35}
+.section-head p{color:var(--ink-2);font-size:.95rem}
+.bg-white{background:#fff}
+
+/* Filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.85rem;font-weight:600;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:26rem}
+.search-box input{flex:1;padding:.6rem .9rem;border-radius:12px;border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,237,.15)}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe7f7}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{position:absolute;left:.7rem;top:.7rem;background:rgba(26,34,51,.82);color:#fff;font-size:.7rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1rem;line-height:1.45}
+.card-body p{font-size:.86rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.75rem;color:var(--ink-3);gap:.5rem}
+.like-btn{display:inline-flex;align-items:center;gap:.28rem;font-size:.76rem;font-weight:700;color:var(--ink-3);padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line);transition:.2s}
+.like-btn:hover{color:var(--accent);border-color:var(--accent)}
+.like-btn.liked{color:#d9591e;background:#fff1e8;border-color:#ffd4bd}
+
+/* Article list */
+.article-list{display:grid;gap:1rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;transition:.25s}
+.article:hover{box-shadow:var(--shadow);border-color:#cdd9f5}
+.article .index{font-size:1.5rem;font-weight:800;color:#c9d6f2;line-height:1.2}
+.article h3{font-size:1.02rem;margin-bottom:.35rem}
+.article p{font-size:.88rem;color:var(--ink-2)}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.tag{font-size:.72rem;color:var(--brand-dark);background:var(--brand-soft);padding:.15rem .55rem;border-radius:6px;font-weight:600}
+.article-foot{display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.3rem;font-size:.76rem;font-weight:600;color:var(--ink-3);padding:.28rem .62rem;border-radius:8px;border:1px solid var(--line);transition:.2s}
+.icon-btn:hover{color:var(--brand-dark);border-color:var(--brand);background:var(--brand-soft)}
+.icon-btn.on{color:#d9591e;border-color:var(--accent);background:#fff1e8}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.1rem;font-weight:700;font-size:.95rem;text-align:left}
+.faq-q i{font-style:normal;font-size:1.2rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.88rem;color:var(--ink-2)}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.88rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;white-space:nowrap}
+tbody tr:hover{background:#f9fbff}
+tbody tr:last-child td{border-bottom:none}
+.pill{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700;background:#eef7ee;color:#2f8a48}
+.pill.warn{background:#fff4e8;color:#c96a12}
+
+/* Subscription */
+.subscribe{background:linear-gradient(130deg,#1f4fb0,#2f6fed 60%,#5b8cff);color:#fff;border-radius:24px;padding:2.3rem 1.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.subscribe h2{font-size:clamp(1.3rem,3vw,1.7rem);margin-bottom:.6rem}
+.subscribe p{color:#dce7ff;font-size:.92rem;max-width:32rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:180px;padding:.75rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff;font-size:.9rem}
+.sub-form input::placeholder{color:#cfdcff}
+.sub-form input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff}
+.sub-form .btn{background:#fff;color:var(--brand-dark)}
+.sub-form .btn:hover{background:#eaf1ff}
+.form-msg{margin-top:.6rem;font-size:.82rem;color:#ffe1cf;min-height:1.1em}
+
+/* Toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(18,26,42,.55);display:grid;place-items:center;padding:1.2rem;z-index:250;opacity:0;pointer-events:none;transition:.25s}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:20px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);transform:translateY(14px);transition:.28s;max-height:86vh;overflow:auto}
+.modal.show .modal-box{transform:none}
+.modal-box h3{font-size:1.1rem;margin-bottom:.6rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.modal-box fieldset{border:none;margin-bottom:.9rem;display:grid;gap:.5rem}
+.modal-box label{display:flex;gap:.5rem;align-items:center;font-size:.88rem;color:var(--ink-2);cursor:pointer}
+.modal-box select,.modal-box input[type=text]{width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-size:.9rem;font-family:inherit}
+.modal-close{position:absolute;right:1rem;top:1rem}
+.modal-box{position:relative}
+
+/* Back to top */
+.to-top{position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:150;font-size:1.1rem}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Footer */
+.site-footer{background:#141c2c;color:#c3cce0;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.84rem;color:#9fa9c0;line-height:1.9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.78rem;color:#7f8aa3}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.7rem 1.15rem;gap:.15rem}
+  .nav a{padding:.75rem .6rem}
+  .header-cta .btn-ghost{display:none}
+  .hero{padding:2.4rem 0 2rem}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+  .article{grid-template-columns:1fr;gap:.4rem}
+  .article .index{font-size:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .subscribe{padding:1.6rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料网每日大赛hlw 首页">
+      <span class="logo-mark">HLW</span>
+      <span>黑料网每日大赛hlw<small>DAILY COMPETITION</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#schedule">赛程安排</a></li>
+        <li><a href="#ranking">每日榜单</a></li>
+        <li><a href="#archive">往期回顾</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享页面</button>
+      <button class="btn btn-primary" id="entryBtn" type="button">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag-line"><span class="dot"></span>每日 10:00 更新 · 赛期进行中</span>
+        <h1>黑料网<em>每日大赛hlw</em>，一站式了解每日大赛全部赛况</h1>
+        <p>黑料网每日大赛hlw 汇总每日大赛的赛程安排、榜单名次、往期内容与评审规则。无论你是第一次接触每日大赛的新读者，还是长期追踪每日大赛榜单的老朋友，都可以在这里找到当天主题、参赛须知与结果公示，让每一次查看都有据可依。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看今日榜单</a>
+          <a class="btn btn-ghost" href="#schedule">了解赛程安排</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>366</b><span>年度赛期（天）</span></div>
+          <div class="stat"><b>24</b><span>赛区主题轮换</span></div>
+          <div class="stat"><b>10:00</b><span>每日榜单更新时间</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日榜单速览">
+        <h2>今日榜单速览<span>12/03 更新</span></h2>
+        <ul>
+          <li class="rank-item"><span class="rank-no">1</span><div><p>城市夜跑光影记录 · 赛区 A</p><small>主题契合度 96 分</small></div></li>
+          <li class="rank-item"><span class="rank-no">2</span><div><p>早餐摊人情味短记 · 赛区 C</p><small>主题契合度 94 分</small></div></li>
+          <li class="rank-item"><span class="rank-no">3</span><div><p>旧书店的一整个下午 · 赛区 B</p><small>主题契合度 92 分</small></div></li>
+          <li class="rank-item"><span class="rank-no">4</span><div><p>手作工坊的第三次尝试 · 赛区 D</p><small>主题契合度 90 分</small></div></li>
+          <li class="rank-item"><span class="rank-no">5</span><div><p>地铁末班车观察笔记 · 赛区 A</p><small>主题契合度 89 分</small></div></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>每日大赛赛程安排与赛区轮换</h2>
+        <p>每日大赛以“一天一主题、一周一循环”的方式运行。黑料网每日大赛hlw 将赛程拆分为主题发布、创作提交、评审汇总、榜单公示四个环节，各赛区按轮换顺序依次开放，避免同一主题反复出现。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">每日大赛本周赛程表</caption>
+          <thead>
+            <tr>
+              <th scope="col">时间节点</th>
+              <th scope="col">赛区</th>
+              <th scope="col">当日主题</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12/01 周一</td>
+              <td>赛区 A · 光影</td>
+              <td>城市夜跑光影记录</td>
+              <td><span class="pill">已公示</span></td>
+            </tr>
+            <tr>
+              <td>12/02 周二</td>
+              <td>赛区 B · 街角</td>
+              <td>旧书店的一整个下午</td>
+              <td><span class="pill">已公示</span></td>
+            </tr>
+            <tr>
+              <td>12/03 周三</td>
+              <td>赛区 C · 烟火</td>
+              <td>早餐摊人情味短记</td>
+              <td><span class="pill warn">评审中</span></td>
+            </tr>
+            <tr>
+              <td>12/04 周四</td>
+              <td>赛区 D · 手作</td>
+              <td>手作工坊的第三次尝试</td>
+              <td><span class="pill">创作提交中</span></td>
+            </tr>
+            <tr>
+              <td>12/05 周五</td>
+              <td>赛区 A · 光影</td>
+              <td>地铁末班车观察笔记</td>
+              <td><span class="pill">待发布</span></td>
+            </tr>
+            <tr>
+              <td>12/06 周六</td>
+              <td>赛区 E · 周末</td>
+              <td>周末菜市场的色彩拼盘</td>
+              <td><span class="pill">待发布</span></td>
+            </tr>
+            <tr>
+              <td>12/07 周日</td>
+              <td>赛区 F · 回溯</td>
+              <td>本周每日大赛亮点复盘</td>
+              <td><span class="pill">待发布</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="夜间城市街道灯光下跑步者的剪影照片，对应每日大赛赛区A光影主题" loading="lazy" width="800" height="500">
+            <span class="badge">赛区 A</span>
+          </div>
+          <div class="card-body">
+            <h3>光影赛区：以城市夜色为主的观察主题</h3>
+            <p>光影赛区关注日常场景中的光线变化，参赛内容以城市夜景、路灯、橱窗反光为主。每日大赛评审更看重画面信息的清晰度与叙事完整性，而非器材参数。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="书店书架与阅读角落的实景照片，对应每日大赛赛区B街角主题" loading="lazy" width="800" height="500">
+            <span class="badge">赛区 B</span>
+          </div>
+          <div class="card-body">
+            <h3>街角赛区：老街区与小型店铺的现场记录</h3>
+            <p>街角赛区鼓励走进书店、修表铺、裁缝店等日常空间，用简短文字说明现场氛围与人物关系。每日大赛榜单中，该赛区作品的人均阅读时长长期位居前列。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="清晨街头早餐摊位热气升腾的照片，对应每日大赛赛区C烟火主题" loading="lazy" width="800" height="500">
+            <span class="badge">赛区 C</span>
+          </div>
+          <div class="card-body">
+            <h3>烟火赛区：早点摊与街边小吃的日常叙事</h3>
+            <p>烟火赛区聚焦生活气息最浓的早点与小吃场景，要求参赛者记录具体细节，比如摊主的动作、顾客的对话片段。黑料网每日大赛hlw 会为每个入选作品附上评审点评。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Ranking</span>
+        <h2>每日大赛榜单与分赛区筛选</h2>
+        <p>榜单按“主题契合度、信息完整度、表达清晰度”三个维度综合评分。你可以用下方标签筛选不同赛区的上榜内容，也可以直接搜索关键词快速找到想看的每日大赛条目。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索每日大赛条目</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：夜跑、书店、早餐" autocomplete="off">
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按赛区筛选">
+        <button class="chip active" data-filter="all" type="button">全部赛区</button>
+        <button class="chip" data-filter="a" type="button">赛区 A 光影</button>
+        <button class="chip" data-filter="b" type="button">赛区 B 街角</button>
+        <button class="chip" data-filter="c" type="button">赛区 C 烟火</button>
+        <button class="chip" data-filter="d" type="button">赛区 D 手作</button>
+        <button class="chip" data-filter="e" type="button">赛区 E 周末</button>
+      </div>
+
+      <p id="resultHint" style="font-size:.84rem;color:var(--ink-3);margin-bottom:1rem">当前显示 12 条每日大赛榜单条目。</p>
+
+      <div class="article-list" id="rankingList">
+        <article class="article" data-area="a" data-key="城市夜跑光影记录 光影 夜晚 路灯">
+          <span class="index">01</span>
+          <div>
+            <h3>城市夜跑光影记录：被路灯切分的十分钟</h3>
+            <p>该条目以十分钟为一个观察窗口，连续记录三条街道上的路灯亮度变化。评审认为其数据记录密度高，图说与路名对应准确，在每日大赛光影赛区中属完成度较高的作品。</p>
+            <div class="tags"><span class="tag">赛区 A</span><span class="tag">光影</span><span class="tag">夜跑</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="c" data-key="早餐摊 人情味 烟火 早点">
+          <span class="index">02</span>
+          <div>
+            <h3>早餐摊人情味短记：一碗豆花的六分钟</h3>
+            <p>作品从顾客排队到摊主递碗，完整记录了早点摊的六个动作节点。语言平实、细节集中，是每日大赛烟火赛区中口碑较好的条目，评论区对“效率与温度”的讨论尤为活跃。</p>
+            <div class="tags"><span class="tag">赛区 C</span><span class="tag">烟火</span><span class="tag">早点摊</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="96">♥ <span>96</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="b" data-key="旧书店 街角 下午 书页">
+          <span class="index">03</span>
+          <div>
+            <h3>旧书店的一整个下午：书页翻动的节奏</h3>
+            <p>条目把书店的声场拆成三种：翻页声、门铃响与顾客问价。评审给到的评价是“安静但不空”，在街角赛区中属典型的慢节奏作品，适合作为每日大赛新投稿者的结构参考。</p>
+            <div class="tags"><span class="tag">赛区 B</span><span class="tag">街角</span><span class="tag">书店</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="87">♥ <span>87</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="d" data-key="手作 工坊 陶艺 尝试 木工">
+          <span class="index">04</span>
+          <div>
+            <h3>手作工坊的第三次尝试：从泥胚到素烧</h3>
+            <p>作者记录了同一件器物在三次拉坯失败后的修正过程，并附上每次失败的具体原因。每日大赛手作赛区将此条目列为“过程可见性”示范内容，强调失败记录同样具备参考价值。</p>
+            <div class="tags"><span class="tag">赛区 D</span><span class="tag">手作</span><span class="tag">陶艺</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="74">♥ <span>74</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="a" data-key="地铁 末班车 观察 笔记 站台">
+          <span class="index">05</span>
+          <div>
+            <h3>地铁末班车观察笔记：站台上的三十种沉默</h3>
+            <p>作品以末班车间隔为节拍，记录候车人群的姿态与行李特征。图说克制、信息标注清楚，是光影赛区近期上榜条目中数据最完整的一篇，也被多位读者作为通勤题材的模板。</p>
+            <div class="tags"><span class="tag">赛区 A</span><span class="tag">光影</span><span class="tag">末班车</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="69">♥ <span>69</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="e" data-key="菜市场 周末 色彩 摊位 蔬果">
+          <span class="index">06</span>
+          <div>
+            <h3>周末菜市场的色彩拼盘：一排摊位的色卡</h3>
+            <p>条目把七个相邻摊位的果蔬颜色整理成一组色卡，再配以摊主的一句话说明。每日大赛周末赛区评审认为该作品兼具观察与设计意识，适合用于日常色彩训练。</p>
+            <div class="tags"><span class="tag">赛区 E</span><span class="tag">周末</span><span class="tag">菜市场</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="61">♥ <span>61</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="b" data-key="修表铺 街角 放大镜 齿轮 老手艺">
+          <span class="index">07</span>
+          <div>
+            <h3>修表铺的放大镜：齿轮之间的四十年</h3>
+            <p>作者以一只机械表的拆装过程为主线，记录了修表师傅的工具摆放习惯。语言简洁，细节可信，该条目在每日大赛街角赛区中因“人物动作清晰”而获得加分。</p>
+            <div class="tags"><span class="tag">赛区 B</span><span class="tag">街角</span><span class="tag">修表</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="55">♥ <span>55</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="c" data-key="夜市 烟火 小吃 摊主 排队">
+          <span class="index">08</span>
+          <div>
+            <h3>夜市长队尽头：一份炒粉的等待成本</h3>
+            <p>条目以排队时间为线索，记录了摊位翻台速度与顾客选择逻辑。每日大赛烟火赛区评审认为其观察视角偏城市生活侧，与往期作品形成互补，未见重复主题。</p>
+            <div class="tags"><span class="tag">赛区 C</span><span class="tag">烟火</span><span class="tag">夜市</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="48">♥ <span>48</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="d" data-key="手作 编织 木质 工具 工坊">
+          <span class="index">09</span>
+          <div>
+            <h3>工具墙上的十六把凿子：手作工坊的秩序</h3>
+            <p>作品聚焦工坊工具墙的排布逻辑，说明每把工具的用途与磨损痕迹。每日大赛手作赛区将其归为“器物观察”类，适合与上一条陶艺作品对照阅读。</p>
+            <div class="tags"><span class="tag">赛区 D</span><span class="tag">手作</span><span class="tag">工具</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="42">♥ <span>42</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="a" data-key="傍晚 天桥 车流 光影 长曝光">
+          <span class="index">10</span>
+          <div>
+            <h3>天桥上的傍晚：车流拖影与归家节奏</h3>
+            <p>条目用三张连拍解释车流速度与灯光拖影的对应关系，并附拍摄时间与天气记录。黑料网每日大赛hlw 在整理榜单时，将该条目标注为“参数说明完整”的典型样本。</p>
+            <div class="tags"><span class="tag">赛区 A</span><span class="tag">光影</span><span class="tag">天桥</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="38">♥ <span>38</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="e" data-key="周末 露营 帐篷 晨雾 草地">
+          <span class="index">11</span>
+          <div>
+            <h3>周末露营的晨雾：帐篷外的第一杯热水</h3>
+            <p>作者以清晨五点到七点的时间轴记录营地变化，语言平实不煽情。每日大赛周末赛区在评审中提到，该作品的时间标注方式值得后续投稿者借鉴。</p>
+            <div class="tags"><span class="tag">赛区 E</span><span class="tag">周末</span><span class="tag">露营</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="33">♥ <span>33</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-area="b" data-key="裁缝 街角 缝纫机 布料 改衣">
+          <span class="index">12</span>
+          <div>
+            <h3>改衣铺的缝纫机：布料上的城市年轮</h3>
+            <p>条目从一摞待改衣服写起，逐一描述顾客需求与师傅的取舍标准。每日大赛街角赛区认为，该作品把“小空间里的信息密度”体现得较为充分。</p>
+            <div class="tags"><span class="tag">赛区 B</span><span class="tag">街角</span><span class="tag">裁缝</span></div>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button" data-count="27">♥ <span>27</span></button>
+              <button class="icon-btn fav-btn" type="button">收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#ranking">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>每日大赛往期内容回顾</h2>
+        <p>往期内容按月份归档，每月整理一次主题重合度与赛区活跃情况。黑料网每日大赛hlw 的归档原则是不删改原文，只补充后续说明，方便读者对比同一主题在不同赛期的呈现差异。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="咖啡馆窗边午后光线与桌椅的照片，用于每日大赛往期内容回顾配图" loading="lazy" width="800" height="500">
+            <span class="badge">11 月归档</span>
+          </div>
+          <div class="card-body">
+            <h3>十一月复盘：光影赛区完成度最高</h3>
+            <p>十一月共开放 30 个赛期，其中光影赛区 8 期、街角赛区 7 期、烟火赛区 6 期。整体来看，光影赛区作品的图说与时间标注最规范，烟火赛区在评论互动上最为活跃，街角赛区则在结构完整性上表现稳定。归档时我们保留了每期的评审意见原文，并补充了主题重合度说明。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="手工工作室桌面上的工具与材料照片，用于每日大赛往期内容回顾配图" loading="lazy" width="800" height="500">
+            <span class="badge">10 月归档</span>
+          </div>
+          <div class="card-body">
+            <h3>十月复盘：手作赛区投稿结构变化明显</h3>
+            <p>十月的手作赛区出现了一个值得注意的变化：越来越多投稿者愿意展示失败过程，而非只呈现成品。这一变化让每日大赛的评审讨论从“好不好看”转向“过程是否可信”。归档页面为此增加了“过程记录”标签，方便读者按需检索，也为后续赛期提供了更清晰的参照。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.15rem">
+        <article class="card">
+          <div class="card-body">
+            <h3>九月：主题轮换首次引入周末赛区</h3>
+            <p>周末赛区在九月首次加入轮换，主因是周末时段投稿量集中。该赛区的主题偏向户外与家庭场景，与工作日赛区形成节奏互补，也缓解了同一主题反复出现的问题。</p>
+            <div class="card-meta"><span>归档编号 2026-09</span><span>9 期</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>八月：评审维度调整为三项</h3>
+            <p>八月起，每日大赛的评分维度固定为主题契合度、信息完整度与表达清晰度三项，取消原有的视觉偏好加分项，减少主观差异，让不同赛区之间的排名更具可比性。</p>
+            <div class="card-meta"><span>归档编号 2026-08</span><span>9 期</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>七月：投稿入口合并为单一流程</h3>
+            <p>七月将原先按赛区分设的多个投稿入口合并为一条流程，投稿者只需填写主题与赛区，其余字段由系统按赛区自动补全，减少了填写负担，也降低了错填赛区的比例。</p>
+            <div class="card-meta"><span>归档编号 2026-07</span><span>10 期</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>参赛指南与评审规则说明</h2>
+        <p>如果你准备参加每日大赛，建议先花几分钟读完以下说明。它涵盖了投稿前需要确认的六件事，以及榜单公示后常见的补充与申诉流程，能显著减少返工与重复沟通。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <h3 style="font-size:1.05rem;margin-bottom:.8rem">投稿前需要确认的六件事</h3>
+          <ul style="display:grid;gap:.7rem">
+            <li>① 主题是否与当日赛区一致。每日大赛的赛区轮换会在赛前一天公布，跨主题投稿通常不进入当次评审。</li>
+            <li>② 图说是否包含时间与地点。缺少基本时空信息的条目，在信息完整度一项会被扣分。</li>
+            <li>③ 文字是否超过字数上限。单条参赛内容建议控制在 300 字以内，过长会影响阅读节奏。</li>
+            <li>④ 图片是否来自本人记录。往期内容中出现的素材说明必须与投稿内容对应，不可混用。</li>
+            <li>⑤ 是否重复提交同一作品。同一作品在相近赛期内重复投稿，只计首次成绩。</li>
+            <li>⑥ 联系信息是否可回访。榜单公示后需要补充说明时，评审组会通过投稿时留下的方式联系。</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size:1.05rem;margin-bottom:.8rem">评审维度与分值参考</h3>
+          <div class="table-wrap">
+            <table>
+              <caption class="skip">每日大赛评审维度与分值表</caption>
+              <thead>
+                <tr><th scope="col">维度</th><th scope="col">说明</th><th scope="col">参考分值</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>主题契合度</td><td>内容是否紧扣当日赛区主题</td><td>40</td></tr>
+                <tr><td>信息完整度</td><td>时间、地点、场景信息是否齐全</td><td>35</td></tr>
+                <tr><td>表达清晰度</td><td>文字是否简洁、图说是否与画面对应</td><td>25</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:.86rem;color:var(--ink-2);margin-top:.9rem">榜单在同一分值区间内不做强制排序，赛区之间不进行横向比较。黑料网每日大赛hlw 在整理榜单时，会保留原始评分与评审评语，方便读者理解名次来源。若对结果存在疑问，可在公示后 48 小时内通过投稿入口提交补充说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于黑料网每日大赛hlw 的常见问题</h2>
+        <p>以下问题来自读者与投稿者最常提及的疑问，答案尽量给出可操作的判断依据，避免模糊表述。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每日大赛每天几点更新榜单？<i>+</i></button>
+          <div class="faq-a"><p>每日大赛榜单固定于每天 10:00 更新前一日的评审结果。若遇赛区轮换或评审缩量，更新时间会顺延并在当日主题说明中提前标注。黑料网每日大赛hlw 的榜单页面与赛程表保持同步，不会单独提前发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一主题能不能连续两天投稿？<i>+</i></button>
+          <div class="faq-a"><p>可以投稿，但不会重复计分。每日大赛的赛区主题按天轮换，同一主题在相近赛期内再次开放时，重复提交的作品只计首次成绩。若内容有实质补充，可在投稿时注明“补充版本”，评审会按新内容单独判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">往期内容为什么不做删改？<i>+</i></button>
+          <div class="faq-a"><p>往期内容是每日大赛榜单的历史依据。删改原文会导致前后期对比失真，也会影响读者对赛区变化趋势的判断。因此归档页面只做两件事：补充后续说明、增加检索标签，正文与评分保持原样。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单名次出现并列时如何处理？<i>+</i></button>
+          <div class="faq-a"><p>总分相同时，依次比较主题契合度、信息完整度、表达清晰度三项得分；仍相同的，按投稿时间先后排序。并列情况会在榜单中标注说明，不影响后续赛期的名次计算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交对榜单结果的补充说明？<i>+</i></button>
+          <div class="faq-a"><p>在公示后 48 小时内，通过页面上的投稿入口选择“补充说明”，填写条目名称与需要更正的具体信息即可。评审组会在三个工作日内回复，确认调整的条目会在归档页面留下记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新读者应该从哪个赛区开始看？<i>+</i></button>
+          <div class="faq-a"><p>建议先从街角赛区与烟火赛区入手。这两个赛区的作品结构稳定、文字说明清晰，适合建立对每日大赛评审标准的整体印象；熟悉之后再看光影与手作赛区，理解门槛会更低。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅每日大赛赛期提醒</h2>
+          <p>留下邮箱，即可在每日大赛赛区主题发布与榜单更新时收到提醒。我们只发送赛程与榜单相关信息，不做其他用途，也可随时取消订阅。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="skip" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="name@example.com" autocomplete="email">
+          <button class="btn" type="submit">订阅提醒</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑料网每日大赛hlw</h4>
+        <p>每日大赛赛程、每日大赛榜单与每日大赛往期内容的整理平台。以可核对的时间、地点与事件信息为准，不做主观臆断，为读者提供稳定、可追溯的赛况记录。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#schedule">赛程安排</a></li>
+          <li><a href="#ranking">每日榜单</a></li>
+          <li><a href="#archive">往期回顾</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门赛区</h4>
+        <ul>
+          <li><a href="#ranking">赛区 A 光影</a></li>
+          <li><a href="#ranking">赛区 B 街角</a></li>
+          <li><a href="#ranking">赛区 C 烟火</a></li>
+          <li><a href="#ranking">赛区 D 手作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><button type="button" class="icon-btn" id="footerEntry">投稿入口</button></li>
+          <li><button type="button" class="icon-btn" id="footerShare">分享页面</button></li>
+          <li><button type="button" class="icon-btn" id="footerReport">反馈建议</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料网每日大赛hlw · 页面更新于 2026-12-03</span>
+      <span>每日大赛内容以公示信息为准，如有疑问请通过投稿入口补充说明。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="icon-btn modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕ 关闭</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "黑料网每日大赛hlw",
+      "url": "https://www.example.com/",
+      "description": "黑料网每日大赛hlw，每日更新每日大赛往期内容、每日大赛榜单与赛制解析。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "黑料网每日大赛hlw",
+      "description": "聚焦每日大赛赛程、榜单与往期内容整理的品牌站点。",
+      "url": "https://www.example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "每日大赛每天几点更新榜单？",
+          "acceptedAnswer": {"@type": "Answer", "text": "每日大赛榜单固定于每天 10:00 更新前一日的评审结果，遇赛区轮换会顺延并在当日主题说明中标注。"}
+        },
+        {
+          "@type": "Question",
+          "name": "同一主题能不能连续两天投稿？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以投稿，但不会重复计分。重复提交的作品只计首次成绩，有实质补充时可注明补充版本。"}
+        },
+        {
+          "@type": "Question",
+          "name": "往期内容为什么不做删改？",
+          "acceptedAnswer": {"@type": "Answer", "text": "往期内容是榜单的历史依据，删改会使前后期对比失真，因此只补充后续说明与检索标签，正文与评分保持原样。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#rankingList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var area = el.getAttribute('data-area');
+      var key = (el.getAttribute('data-key') || '').toLowerCase();
+      var text = el.textContent.toLowerCase();
+      var matchArea = (currentFilter === 'all') || (area === currentFilter);
+      var matchQuery = !q || key.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchArea && matchQuery;
+      el.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(hint){
+      hint.textContent = shown > 0
+        ? '当前显示 ' + shown + ' 条每日大赛榜单条目。'
+        : '没有找到匹配的每日大赛条目，请尝试“书店”“早餐”“夜跑”等关键词。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Likes */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    var liked = btn.classList.toggle('liked');
+    span.textContent = liked ? base + 1 : base;
+    toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* Favorite */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.textContent = on ? '已收藏' : '收藏';
+    toast(on ? '已加入收藏，可在本地列表查看' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if(!btn) return;
+    var link = btn.getAttribute('data-link') || location.href;
+    var full = location.origin + location.pathname + link;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(full).then(done).catch(function(){ fallbackCopy(full, done); });
+    } else {
+      fallbackCopy(full, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ toast('复制失败，请手动复制链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Share */
+  function sharePage(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      fallbackCopy(url, function(){ toast('页面链接已复制，可直接分享给朋友'); });
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', sharePage);
+  document.getElementById('footerShare').addEventListener('click', sharePage);
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  var entryHtml =
+    '<p>请先确认赛区与当日主题，再填写基础信息。提交后我们会按赛区分配评审，结果在次日榜单中体现。</p>' +
+    '<label class="skip" for="entryArea">选择赛区</label>' +
+    '<select id="entryArea">' +
+      '<option value="a">赛区 A · 光影</option>' +
+      '<option value="b">赛区 B · 街角</option>' +
+      '<option value="c">赛区 C · 烟火</option>' +
+      '<option value="d">赛区 D · 手作</option>' +
+      '<option value="e">赛区 E · 周末</option>' +
+    '</select>' +
+    '<label class="skip" for="entryTitle" style="margin-top:.7rem">作品标题</label>' +
+    '<input type="text" id="entryTitle" placeholder="填写作品标题，如：清晨豆浆摊的六分钟" style="margin-top:.7rem">' +
+    '<p style="margin-top:.9rem">提交即表示你已阅读并认可每日大赛的评审规则与公示流程。</p>' +
+    '<button class="btn btn-primary" type="button" id="entrySubmit">提交投稿</button>';
+
+  function openEntry(){
+    openModal('投稿入口', entryHtml);
+    var submit = document.getElementById('entrySubmit');
+    submit.addEventListener('click', function(){
+      var title = document.getElementById('entryTitle').value.trim();
+      if(!title){
+        toast('请先填写作品标题');
+        document.getElementById('entryTitle').focus();
+        return;
+      }
+      closeModal();
+      toast('投稿已提交，评审结果将在次日榜单中公示');
+    });
+  }
+  document.getElementById('entryBtn').addEventListener('click', openEntry);
+  document.getElementById('footerEntry').addEventListener('click', openEntry);
+
+  var reportHtml =
+    '<p>如果你发现页面信息与公示内容不一致，或对某个条目有补充说明，请选择类型后提交。我们会在三个工作日内回复。</p>' +
+    '<fieldset>' +
+      '<legend class="skip">反馈类型</legend>' +
+      '<label><input type="radio" name="reportType" value="信息更正" checked> 信息更正</label>' +
+      '<label><input type="radio" name="reportType" value="补充说明"> 补充说明</label>' +
+      '<label><input type="radio" name="reportType" value="页面反馈"> 页面反馈</label>' +
+    '</fieldset>' +
+    '<button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>';
+  document.getElementById('footerReport').addEventListener('click', function(){
+    openModal('反馈建议', reportHtml);
+    document.getElementById('reportSubmit').addEventListener('click', function(){
+      closeModal();
+      toast('反馈已收到，感谢你的补充');
+    });
+  });
+
+  /* Subscribe form */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，赛程与榜单更新时会发送提醒。';
+    subEmail.value = '';
+    toast('订阅成功');
+  });
+})();
+</script>
+</body>
+</html>
