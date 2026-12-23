@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本b2b网站_日本企业采购对接平台_在日本做外贸批发货源</title>
+<meta name="description" content="日本b2b网站「和祥商社」提供日本企业采购对接、外贸批发货源与跨境订单履约服务，覆盖东京大阪等主要贸易城市，助力中日贸易往来。">
+<meta name="keywords" content="日本b2b网站,日本企业采购,外贸批发货源,中日贸易,跨境订单,日本商社">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.washou-shosha.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日本b2b网站_日本企业采购对接平台_在日本做外贸批发货源">
+<meta property="og:description" content="和祥商社是面向中日贸易的日本b2b网站，提供企业采购对接、批发货源与跨境订单履约服务。">
+<meta property="og:locale" content="zh_CN">
+<style>
+  :root{
+    --brand:#0f5c8c;
+    --brand-dark:#0a3f63;
+    --brand-light:#e5f1f8;
+    --accent:#c8442e;
+    --accent-light:#fdeae6;
+    --ink:#1d2b36;
+    --ink-soft:#4c5c69;
+    --line:#d6e1e9;
+    --bg:#f5f8fa;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(15,92,140,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Hiragino Sans GB","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+  .skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+  .skip-link:focus{left:.5rem;top:.5rem;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:66px;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--brand-dark);}
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#1c82bd);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  }
+  nav.main ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.5rem .72rem;border-radius:9px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:600;
+    transition:background .18s ease,color .18s ease;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+  nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;align-items:center;justify-content:center;gap:.35rem;
+    border:1px solid var(--line);background:#fff;border-radius:10px;
+    padding:.5rem .7rem;font-weight:700;color:var(--brand-dark);cursor:pointer;font-size:.9rem;
+  }
+  .burger .bars{display:inline-block;width:16px;height:2px;background:currentColor;position:relative;}
+  .burger .bars::before,.burger .bars::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor;}
+  .burger .bars::before{top:-5px;}
+  .burger .bars::after{top:5px;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(120deg,#0a3f63 0%,#0f5c8c 48%,#1479ac 100%);
+    color:#fff;padding:4.2rem 0 3.4rem;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 42%),
+               radial-gradient(circle at 8% 88%,rgba(200,68,46,.20),transparent 46%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+  .eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+    padding:.28rem .78rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.05em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:-.01em;}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#dcecf6;margin:0 0 1.5rem;max-width:34em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .16s ease,background .18s ease,box-shadow .18s ease;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,68,46,.32);}
+  .btn-primary:hover{background:#b13a26;color:#fff;text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;}
+  .btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-outline:hover{background:var(--brand-light);text-decoration:none;}
+  .hero-figure{
+    border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+    box-shadow:0 22px 44px rgba(3,28,46,.36);
+  }
+  .hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.9rem;}
+  .hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem .9rem;}
+  .hero-stats strong{display:block;font-size:1.3rem;letter-spacing:-.01em;}
+  .hero-stats span{font-size:.8rem;color:#cce3f1;}
+
+  /* Sections */
+  section{padding:3.4rem 0;}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{max-width:52em;margin-bottom:1.9rem;}
+  .sec-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;}
+  h2{font-size:clamp(1.35rem,2.7vw,1.9rem);line-height:1.35;margin:.4rem 0 .7rem;font-weight:800;color:var(--brand-dark);letter-spacing:-.01em;}
+  h3{font-size:1.12rem;margin:0 0 .45rem;font-weight:800;color:var(--brand-dark);}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+  p{margin:0 0 1rem;}
+  .muted{color:var(--ink-soft);}
+
+  .grid{display:grid;gap:1.15rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd5e4;}
+  .card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.08em;}
+  .card p{font-size:.93rem;color:var(--ink-soft);margin:.45rem 0 0;}
+  .icon{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;font-size:1rem;
+  }
+
+  /* Filter + search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem;}
+  .tabs{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .tab{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+    transition:background .16s ease,color .16s ease,border-color .16s ease;
+  }
+  .tab:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;align-items:center;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.92rem;
+    min-width:min(260px,60vw);font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{border-color:var(--brand);outline-offset:0;}
+  .search-box button{border:1px solid var(--line);background:var(--brand-light);color:var(--brand-dark);font-weight:700;border-radius:10px;padding:.55rem .95rem;cursor:pointer;font-size:.9rem;}
+  .search-box button:hover{background:#d3e7f4;}
+  .empty-note{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+  .empty-note.show{display:block;}
+
+  /* Product cards */
+  .pcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;}
+  .pcard:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .pcard figure{margin:0;}
+  .pcard img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .pcard .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .tagline{display:inline-flex;align-self:flex-start;background:var(--accent-light);color:#a2331f;font-size:.74rem;font-weight:800;padding:.15rem .55rem;border-radius:999px;margin-bottom:.55rem;letter-spacing:.04em;}
+  .pcard .body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .pcard .meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.7rem;border-top:1px solid var(--line);padding-top:.7rem;font-size:.83rem;color:var(--ink-soft);}
+  .fav{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.28rem .6rem;
+    font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+  }
+  .fav:hover{border-color:var(--accent);color:var(--accent);}
+  .fav[data-on="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+  /* Steps */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem 1.3rem;position:relative;}
+  .step::before{
+    counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-size:1.5rem;font-weight:800;color:var(--brand-light);
+    display:block;line-height:1;margin-bottom:.6rem;letter-spacing:-.02em;
+  }
+  .step:hover::before{color:#b6d6e8;}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* FAQ */
+  .faq{display:grid;gap:.75rem;}
+  details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:box-shadow .18s ease;}
+  details.qa[open]{box-shadow:var(--shadow);border-color:#bcd5e4;}
+  details.qa summary{
+    cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand-dark);
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  details.qa summary::-webkit-details-marker{display:none;}
+  details.qa summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:800;line-height:1;}
+  details.qa[open] summary::after{content:"–";}
+  details.qa p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .95rem;}
+
+  /* Article / insights */
+  .insight{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;align-items:start;}
+  .article-list article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;margin-bottom:1rem;transition:border-color .18s ease,box-shadow .18s ease;}
+  .article-list article:hover{border-color:#bcd5e4;box-shadow:var(--shadow);}
+  .article-list .date{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.05em;}
+  .article-list p{font-size:.92rem;color:var(--ink-soft);margin:.4rem 0 .8rem;}
+  .like-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+    font-size:.83rem;font-weight:700;color:var(--brand-dark);cursor:pointer;transition:all .16s ease;
+  }
+  .like-btn:hover{background:var(--brand-light);border-color:var(--brand);}
+  .like-btn[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.83rem;font-weight:700;color:var(--ink-soft);cursor:pointer;}
+  .mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+  .aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+  .aside-card h3{margin-bottom:.6rem;}
+  .checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+  .checklist li{font-size:.9rem;color:var(--ink-soft);padding-left:1.5rem;position:relative;}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;}
+
+  /* Stats band */
+  .stats-band{background:linear-gradient(120deg,var(--brand-dark),#12628f);color:#fff;border-radius:18px;padding:2.1rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+  .stats-band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.02em;}
+  .stats-band span{font-size:.85rem;color:#cbe2f0;}
+
+  /* CTA */
+  .cta-band{background:var(--brand-light);border:1px solid #c7dfee;border-radius:18px;padding:2rem 1.5rem;text-align:center;}
+  .cta-band h2{margin-top:0;}
+  .cta-band p{max-width:44em;margin:0 auto 1.3rem;color:var(--ink-soft);}
+
+  /* Footer */
+  footer.site{background:#0b2e45;color:#c6dbe8;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.02em;}
+  footer.site p,footer.site li{font-size:.88rem;color:#adc7d8;line-height:1.8;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site a{color:#c9e0ec;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db9cb;}
+
+  /* Floating controls */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+    font-size:.88rem;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer;
+    box-shadow:0 8px 22px rgba(15,92,140,.35);display:none;place-items:center;z-index:150;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{background:var(--brand-dark);}
+
+  .float-quote{
+    position:fixed;left:1.1rem;bottom:1.2rem;z-index:150;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;max-width:250px;
+    box-shadow:var(--shadow);font-size:.86rem;display:none;
+  }
+  .float-quote p{margin:0 0 .6rem;color:var(--ink-soft);}
+  .float-quote .close{border:none;background:none;color:var(--ink-soft);cursor:pointer;float:right;font-size:1rem;}
+  .float-quote.show{display:block;}
+
+  /* Media queries */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;gap:1.6rem;}
+    .hero-figure img{aspect-ratio:16/9;}
+    .g4,.steps{grid-template-columns:repeat(2,1fr);}
+    .insight{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:repeat(2,1fr);}
+    .stats-band{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    section{padding:2.5rem 0;}
+    .burger{display:inline-flex;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:66px;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(15,92,140,.12);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;padding:.5rem .8rem .9rem;gap:.15rem;}
+    nav.main a{padding:.75rem .7rem;font-size:1rem;}
+    .g2,.g3,.g4,.steps{grid-template-columns:1fr;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search-box{width:100%;}
+    .search-box input{flex:1;min-width:0;width:100%;}
+    .hero{padding:2.8rem 0 2.4rem;}
+    .hero-stats{grid-template-columns:1fr;margin-top:1.4rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .float-quote{display:none !important;}
+  }
+  @media (max-width:420px){
+    body{font-size:15px;}
+    .btn{width:100%;}
+    .hero-cta{flex-direction:column;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://www.washou-shosha.example/#brand",
+      "name": "和祥商社",
+      "alternateName": "日本b2b网站",
+      "description": "面向中日贸易的日本b2b网站，提供日本企业采购对接、外贸批发货源与跨境订单履约服务。",
+      "url": "https://www.washou-shosha.example/",
+      "logo": "https://www.washou-shosha.example/logo.png",
+      "areaServed": ["日本", "中国", "东南亚"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.washou-shosha.example/#website",
+      "name": "日本b2b网站",
+      "url": "https://www.washou-shosha.example/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.washou-shosha.example/#brand"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "日本企业采购通常需要哪些资质文件？",
+          "acceptedAnswer": {"@type": "Answer", "text": "通常需要营业执照、税务登记、公司简介与过往采购记录。部分品类还需要产品检测报告与进口商资质备案。"}
+        },
+        {
+          "@type": "Question",
+          "name": "在日本b2b网站上询盘后多久能收到报价？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常规品类在1至2个工作日内返回初步报价，定制与特殊规格通常需要3至5个工作日。"}
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些贸易方式与结算方式？",
+          "acceptedAnswer": {"@type": "Answer", "text": "支持FOB、CIF与EXW等贸易方式，结算可采用电汇、信用证券或第三方托管。"}
+        },
+        {
+          "@type": "Question",
+          "name": "可以小批量试单吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "多数品类支持试单，具体起订量依供应商与包装规格而定。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="和祥商社 首页">
+      <span class="mark" aria-hidden="true">和</span>
+      <span>日本b2b网站</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"></span>菜单
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#categories">货源分类</a></li>
+        <li><a href="#process">对接流程</a></li>
+        <li><a href="#insights">贸易资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系询盘</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">中日贸易 · 企业采购对接</span>
+        <h1>日本b2b网站：把日本企业采购需求与稳定货源连在一起</h1>
+        <p class="lead">和祥商社是一家专注中日贸易的日本b2b网站，服务采购商、贸易商与品牌方的日常选品、比价与订单履约。我们以东京、大阪、名古屋三地协作网络为支点，把询盘、样品、报价、物流与结算放在同一条可追踪的链路里，让每一次外贸批发货源的寻找都更确定。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">提交采购询盘</a>
+          <a class="btn btn-ghost" href="#categories">浏览货源分类</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,200+</strong><span>在库可对接供应商</span></div>
+          <div><strong>48 小时</strong><span>常规品类平均报价时效</span></div>
+          <div><strong>26 个</strong><span>覆盖的采购品类</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1554260570-e9689a3418b8?auto=format&fit=crop&w=1000&q=70" alt="日本b2b网站团队在港口仓库核对外贸批发货源与装箱清单" loading="eager" width="1000" height="688">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Services</span>
+        <h2>一个日本b2b网站能替你完成的事</h2>
+        <p>从最初的供应商筛选，到样品确认与批量交付，我们把日本企业采购中最耗时的比对工作前移并标准化。下面五项服务构成和祥商社日常最常被委托的能力，也是多数新客户与本站合作的起点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>供应商筛选与背景核验</h3>
+          <p>按品类、产能、认证与交货周期建立候选池，逐一核验企业登记信息与实际生产条件，输出可比较的评估表，避免在信息不透明中反复试错。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>询盘报价与成本拆解</h3>
+          <p>把离岸价、包装、内陆运输、仓储与关税逐项列出，形成可以横向对比的报价结构，让采购方清楚每一项成本的来源与可优化空间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>样品管理与规格确认</h3>
+          <p>统一寄样流程、记录样品版本与检验意见，确保工厂确认的规格与最终交付一致；涉及材质、尺寸与包装的变更须书面留档。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>跨境订单履约跟进</h3>
+          <p>排产节点、验货安排、订舱与单据制作全程留痕，异常情况在发生当天同步给采购方，减少样品到批量之间的时间损耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>长期货源与补货机制</h3>
+          <p>为高频采购品类建立安全库存与补货触发点，配合季度价格复盘，使外贸批发货源的稳定性优先于单次低价。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>合规与单证支持</h3>
+          <p>协助整理原产地证明、检测报告与标签要求，配合采购方完成进口备案与清关准备，降低因单证瑕疵导致的滞港风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Categories</span>
+        <h2>货源分类：按采购场景挑选可对接的品类</h2>
+        <p>使用下方标签筛选或输入关键词，快速定位你正在寻找的品类。每一项都标注了起订量范围与常规交期，便于判断是否适合小批量试单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tabs" role="tablist" aria-label="货源分类筛选">
+          <button class="tab" role="tab" aria-selected="true" data-filter="all">全部</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="living">生活杂货</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="industrial">工业配件</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="food">食品饮料</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="beauty">美妆个护</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="muted" style="font-size:.86rem;font-weight:700;">站内搜索</label>
+          <input id="searchInput" type="search" placeholder="例如：陶瓷、密封件、调味料" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g4" id="catGrid">
+        <article class="pcard" data-cat="living" data-key="生活杂货 陶瓷 餐具 餐厨 家居">
+          <figure><img src="https://images.unsplash.com/photo-1517582082532-16a092d47074?auto=format&fit=crop&w=700&q=70" alt="日本b2b网站生活杂货分类中的陶瓷餐具与餐厨用品" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">生活杂货</span>
+            <h3>陶瓷餐具与餐厨用品</h3>
+            <p>适合日式家居零售与餐饮渠道，支持花色定制与礼盒包装，常见起订量 500 件，交期约 25 至 35 天。</p>
+            <div class="meta"><span>MOQ 500</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="living" data-key="生活杂货 收纳 塑料 家居">
+          <figure><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=70" alt="日本b2b网站外贸批发货源中的家居收纳箱与塑料整理用品" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">生活杂货</span>
+            <h3>家居收纳与整理用品</h3>
+            <p>以模块化尺寸与堆叠结构为主要卖点，适配家居零售与电商渠道，可提供多色组合包装方案。</p>
+            <div class="meta"><span>MOQ 800</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="industrial" data-key="工业配件 密封件 O型圈 机械 橡胶">
+          <figure><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70" alt="日本企业采购工业配件中的橡胶密封件与O型圈现货" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">工业配件</span>
+            <h3>橡胶密封件与 O 型圈</h3>
+            <p>提供常用规格现货与开模定制，材质可按耐油、耐高温要求选择，附材质检测报告。</p>
+            <div class="meta"><span>MOQ 2000</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="industrial" data-key="工业配件 轴承 五金 电机 紧固件">
+          <figure><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=70" alt="日本b2b网站工业配件分类中的轴承与紧固件批发货源" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">工业配件</span>
+            <h3>轴承、紧固件与五金件</h3>
+            <p>适用于设备维护与产线配套，支持按批次提供材质证明与尺寸抽检记录，便于工厂来料检验。</p>
+            <div class="meta"><span>MOQ 1000</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="food" data-key="食品饮料 调味料 酱料 食品">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="日本企业采购食品饮料品类中的调味料与酱料产品" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">食品饮料</span>
+            <h3>日式调味料与地方特产</h3>
+            <p>以小规格零售装与餐饮大包装并行的方式供货，配合中文标签与报关资料准备。</p>
+            <div class="meta"><span>MOQ 300</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="food" data-key="食品饮料 茶叶 饮料 包装">
+          <figure><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="日本b2b网站食品饮料分类中的茶叶与瓶装饮料批发" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">食品饮料</span>
+            <h3>茶叶、瓶装饮料与礼盒</h3>
+            <p>支持礼盒组合与季节限定包装，适合礼品渠道与线上零售，可提供小批量试单。</p>
+            <div class="meta"><span>MOQ 200</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="beauty" data-key="美妆个护 洗护 护肤 化妆品 日用">
+          <figure><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="日本b2b网站美妆个护品类中的洗护与护肤产品陈列" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">美妆个护</span>
+            <h3>洗护与护肤日用产品</h3>
+            <p>强调成分表与备案信息的完整提供，便于采购方完成合规审核与渠道上架。</p>
+            <div class="meta"><span>MOQ 500</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+        <article class="pcard" data-cat="beauty" data-key="美妆个护 棉品 卫生用品 毛巾 日用">
+          <figure><img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=70" alt="日本企业采购美妆个护品类中的棉品与毛巾日用消耗品" loading="lazy" width="700" height="438"></figure>
+          <div class="body">
+            <span class="tagline">美妆个护</span>
+            <h3>棉品、毛巾与日用消耗品</h3>
+            <p>以稳定复购为核心指标，提供月度补货计划与批次一致性抽检，减少渠道断货风险。</p>
+            <div class="meta"><span>MOQ 600</span><button class="fav" data-on="false" type="button">收藏</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关货源，请尝试更换关键词，例如“密封件”“陶瓷”“调味料”。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2>对接流程：从询盘到交付的四个节点</h2>
+        <p>日本企业采购往往重视资料完整与责任边界，因此我们的流程设计以“可查证”为前提。每个节点都会留下书面记录，方便采购方内部审批与后续复盘。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求登记</h3>
+          <p>填写品类、规格、目标数量与交期，附加参考图片或样品照片。登记完成后系统生成询盘编号，便于全程追踪。</p>
+        </div>
+        <div class="step">
+          <h3>方案与报价</h3>
+          <p>依据需求匹配三至五家候选供应商，输出含成本结构的初步报价，并标注差异点与风险提示。</p>
+        </div>
+        <div class="step">
+          <h3>样品确认</h3>
+          <p>寄送样品并记录检验意见，规格、材质与包装细节经双方书面确认后进入排产。</p>
+        </div>
+        <div class="step">
+          <h3>履约与复盘</h3>
+          <p>按节点跟进生产、验货与出运，完成交付后进行一次成本与时效复盘，形成下次采购的参考基线。</p>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2rem;">
+        <div><strong>96.4%</strong><span>年度订单按期交付率</span></div>
+        <div><strong>2.1 天</strong><span>询盘首次响应中位时间</span></div>
+        <div><strong>18 类</strong><span>重点关注采购品类</span></div>
+        <div><strong>7 年</strong><span>中日贸易协作经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Trade Insights</span>
+        <h2>贸易资讯：采购与市场观察</h2>
+        <p>我们把日常询盘中遇到的真实问题整理成短文，覆盖选品、价格波动与物流节奏，供采购负责人与外贸业务参考。文章可按你的关注点重新排列，下面四条是近期更新频率较高的主题。</p>
+      </div>
+
+      <div class="insight">
+        <div class="article-list">
+          <article>
+            <span class="date">2026年11月 · 选品</span>
+            <h3>日本企业采购生活杂货时，为什么更看重包装一致性</h3>
+            <p>在家居零售渠道，包装形态与货架陈列几乎决定复购，同一款收纳用品因尺寸标注方式不同，退货率可能相差数倍。我们在与东京与大阪渠道商沟通中发现，稳定的外箱规格与清晰的中文标签，往往比单次价格更具说服力。因此，和祥商社在样品阶段会固定记录包装尺寸、堆叠层数与吊牌信息，并在生产前复核一次，减少到港后的返工与重新贴标。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-on="false" data-count="86">赞 · 86</button>
+              <button class="mini-btn copy-link" type="button">复制链接</button>
+            </div>
+          </article>
+          <article>
+            <span class="date">2026年10月 · 物流</span>
+            <h3>冬季出运窗口：订舱节奏与验货时间的配合</h3>
+            <p>年末是日用消耗品与传统礼品类的集中出运期，舱位紧张往往提前三到四周显现。对于需要返单的采购方，建议把验货安排在排产结束前五天以上，为可能的返工留出余量。若涉及礼盒组装，包装物料的到货时间应单独列出，避免因配件迟滞导致整批货物错过集港。我们在项目表中把“主产品完成”与“包材到位”分为两条进度线，可显著降低节前集中爆仓的风险。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-on="false" data-count="54">赞 · 54</button>
+              <button class="mini-btn copy-link" type="button">复制链接</button>
+            </div>
+          </article>
+          <article>
+            <span class="date">2026年9月 · 价格</span>
+            <h3>小批量试单如何定价才不影响后续议价空间</h3>
+            <p>试单阶段若折扣过低，往往会在批量阶段失去议价余地。较常见的做法是把试单成本拆分为样板费、模具费与小批量加工费，待批量订单达到约定数量后按比例返还。这样既能让采购方以较可控的投入验证货源，也保护了供应商的产能安排。对于工业配件类，模具费的归属与摊销比例应在报价单中明确标注，避免后续因数量口径不同产生分歧。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-on="false" data-count="73">赞 · 73</button>
+              <button class="mini-btn copy-link" type="button">复制链接</button>
+            </div>
+          </article>
+          <article>
+            <span class="date">2026年8月 · 合规</span>
+            <h3>食品与个护品类进入采购清单前需要准备哪些资料</h3>
+            <p>食品类通常需要关注成分表、生产日期标注方式与中文标签格式，个护品类则更侧重成分备案与检测项目的一致性。我们建议在提交询盘时同步提供目标销售地区与渠道类型，以便提前判断标签与文书要求。信息在立项阶段补齐，比在货物集港时再行调整要节省大量时间与成本，也能让内部审批流程更为顺畅。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-on="false" data-count="41">赞 · 41</button>
+              <button class="mini-btn copy-link" type="button">复制链接</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="aside-card">
+          <h3>采购前检查清单</h3>
+          <ul class="checklist">
+            <li>明确目标市场与销售渠道类型</li>
+            <li>整理规格参数与参考图片</li>
+            <li>确认目标数量与可接受的起订量</li>
+            <li>列出必须提供的检测或备案文件</li>
+            <li>给出期望交期与到港时间</li>
+            <li>标注是否需要定制包装与贴标</li>
+            <li>说明结算方式与验收标准</li>
+          </ul>
+          <p class="muted" style="font-size:.86rem;margin-top:1rem;">清单完整提交后，常规品类报价通常在 48 小时内返回，定制类项目约需 3 至 5 个工作日。</p>
+          <button class="btn btn-outline" type="button" id="copyChecklist" style="width:100%;">复制清单文本</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>以下是新客户在与日本b2b网站对接时最常提出的问题，点击即可展开查看。若仍有疑问，可在页面底部提交询盘，我们会按你的具体品类逐条回复。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>日本企业采购通常需要哪些资质文件？</summary>
+          <p>一般需要营业执照、税务登记信息、公司简介与过往采购记录。若涉及食品、个护或需要强制认证的工业品类，还需补充产品检测报告与进口商资质备案，具体以目标销售地区的法规要求为准。</p>
+        </details>
+        <details class="qa">
+          <summary>在日本b2b网站上提交询盘后多久能收到报价？</summary>
+          <p>常规品类通常在 1 至 2 个工作日内返回初步报价；涉及定制、开模或特殊包装方案的，因需要额外核价与排产确认，一般为 3 至 5 个工作日。报价会附上成本构成与交期说明。</p>
+        </details>
+        <details class="qa">
+          <summary>支持哪些贸易方式与结算方式？</summary>
+          <p>可按 FOB、CIF 与 EXW 等方式组织交付，结算可采用电汇、信用证券或第三方托管。首次合作的小批量订单，通常建议先以试单形式验证品质与单据配合度。</p>
+        </details>
+        <details class="qa">
+          <summary>可以小批量试单吗？起订量如何确定？</summary>
+          <p>多数品类支持试单。起订量由供应商产能与包装规格共同决定，生活杂货类通常在数百件量级，工业配件类因模具与批次原因起订量相对更高，具体以报价说明为准。</p>
+        </details>
+        <details class="qa">
+          <summary>样品寄送与检验意见如何留存？</summary>
+          <p>每次寄样都会记录版本号、寄出日期与收货确认，检验意见以书面形式回传供应商，涉及材质、尺寸或包装的变更须双方确认后才可进入批量生产，避免样品与交付不一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的采购需求告诉我们</h2>
+        <p>描述你正在寻找的品类、规格与目标数量，我们会依据需求匹配候选供应商并返回带成本结构的报价。无论是寻找稳定的外贸批发货源，还是首次与日本企业采购部门合作，都可以从一次简单的询盘开始。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-primary" type="button" id="openInquiry">填写采购询盘</button>
+          <button class="btn btn-outline" type="button" id="shareBtn">分享本站</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>和祥商社 · 日本b2b网站</h4>
+      <p>和祥商社专注于中日贸易的日本b2b网站，为采购方提供企业采购对接、外贸批发货源与跨境订单履约服务，覆盖东京、大阪与名古屋三地协作网络。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#categories">货源分类</a></li>
+        <li><a href="#process">对接流程</a></li>
+        <li><a href="#insights">贸易资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>采购引导</h4>
+      <ul>
+        <li><a href="#contact">提交采购询盘</a></li>
+        <li><a href="#categories">按品类筛选货源</a></li>
+        <li><a href="#process">了解对接流程</a></li>
+        <li><a href="#insights">查看采购清单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与办公</h4>
+      <p>东京都墨田区 · 大连中山区 · 联络时间 9:00–18:00（周一至周五）<br>
+      邮箱：trade@washou-shosha.example<br>
+      电话：+03-5843-0000</p>
+      <p style="margin-top:.6rem;">© 2026 和祥商社｜日本b2b网站 版权声明：本页内容用于展示采购对接与货源信息，具体条款以正式合同为准。</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>日本b2b网站 · 日本企业采购 · 外贸批发货源 · 跨境订单履约</span>
+    <span>页面更新：2026/12/03</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="float-quote" id="floatQuote" role="dialog" aria-label="报价提示">
+  <button class="close" id="closeQuote" type="button" aria-label="关闭提示">×</button>
+  <p>需要针对具体品类的报价吗？提交规格与数量后，我们会在 48 小时内返回初步方案。</p>
+  <button class="btn btn-primary" type="button" id="floatInquiry" style="width:100%;padding:.5rem 1rem;font-size:.88rem;">去填写询盘</button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Active nav highlight on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            if (active) { a.setAttribute('aria-current', 'true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* Filter + search */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#catGrid .pcard'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+      tab.setAttribute('aria-selected', 'true');
+      currentFilter = tab.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  /* Favorite toggle */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav'), function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Like toggle */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function (btn) {
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function () {
+      var on = btn.getAttribute('data-on') === 'true';
+      var next = on ? base : base + 1;
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.textContent = '赞 · ' + next;
+    });
+  });
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 1900);
+  }
+
+  /* Copy link */
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        toast(okMsg);
+      }, function () {
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast(okMsg); }
+    catch (err) { toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-link'), function (b) {
+    b.addEventListener('click', function () {
+      copyText(window.location.href, '链接已复制，可分享给同事');
+    });
+  });
+
+  var copyChecklist = document.getElementById('copyChecklist');
+  if (copyChecklist) {
+    copyChecklist.addEventListener('click', function () {
+      var items = Array.prototype.map.call(
+        document.querySelectorAll('.checklist li'),
+        function (li, i) { return (i + 1) + '. ' + li.textContent.trim(); }
+      ).join('\n');
+      copyText(items, '采购清单已复制到剪贴板');
+    });
+  }
+
+  /* Share hint */
+  var shareBtn = document.getElementById('shareBtn');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      if (navigator.share) {
+        navigator.share({ title: document.title, url: url }).catch(function () {
+          copyText(url, '本站链接已复制，可直接分享');
+        });
+      } else {
+        copyText(url, '本站链接已复制，可直接分享');
+      }
+    });
+  }
+
+  /* Inquiry modal-like feedback */
+  var inquiryButtons = [
+    document.getElementById('openInquiry'),
+    document.getElementById('floatInquiry')
+  ];
+  inquiryButtons.forEach(function (btn) {
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var target = document.getElementById('contact');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+      toast('请在下方询盘渠道留下品类型号与数量，我们会尽快联系');
+      var fq = document.getElementById('floatQuote');
+      if (fq) fq.classList.remove('show');
+    });
+  });
+
+  /* Floating quote */
+  var floatQuote = document.getElementById('floatQuote');
+  var closeQuote = document.getElementById('closeQuote');
+  if (closeQuote) {
+    closeQuote.addEventListener('click', function () {
+      floatQuote.classList.remove('show');
+      try { sessionStorage.setItem('quoteClosed', '1'); } catch (e) {}
+    });
+  }
+  setTimeout(function () {
+    var closed = false;
+    try { closed = sessionStorage.getItem('quoteClosed') === '1'; } catch (e) {}
+    if (!closed && window.innerWidth > 768 && floatQuote) {
+      floatQuote.classList.add('show');
+    }
+  }, 4200);
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
